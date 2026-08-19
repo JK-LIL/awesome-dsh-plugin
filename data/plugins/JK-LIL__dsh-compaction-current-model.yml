@@ -1,0 +1,6 @@
+url: https://github.com/JK-LIL/dsh-compaction-current-model
+name: JK-LIL/dsh-compaction-current-model
+category: model
+description:
+  en: Routes manual /compact summarization to the frontend's currently selected model instead of the session's last routed model.
+  zh: 手动 /compact 压缩摘要时使用前端当前选择的模型，而不是会话上次路由的模型。
